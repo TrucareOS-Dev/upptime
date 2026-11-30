@@ -4,18 +4,20 @@
     "url": "$SECRET_SITE_PROD_REV",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "prod-rev",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 364,
-    "timeDay": 392,
-    "timeWeek": 245,
-    "timeMonth": 438,
-    "timeYear": 364,
-    "dailyMinutesDown": {}
+    "time": 362,
+    "timeDay": 301,
+    "timeWeek": 241,
+    "timeMonth": 431,
+    "timeYear": 362,
+    "dailyMinutesDown": {
+      "2026-11-30": 0
+    }
   },
   {
     "name": "Prod Cred",
@@ -76,18 +78,20 @@
     "url": "$SECRET_SITE_PROD_PORTAL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "prod-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 205,
-    "timeDay": 276,
-    "timeWeek": 181,
-    "timeMonth": 202,
-    "timeYear": 205,
-    "dailyMinutesDown": {}
+    "time": 204,
+    "timeDay": 207,
+    "timeWeek": 175,
+    "timeMonth": 200,
+    "timeYear": 204,
+    "dailyMinutesDown": {
+      "2026-11-30": 0
+    }
   },
   {
     "name": "Prod Developer Portal",
